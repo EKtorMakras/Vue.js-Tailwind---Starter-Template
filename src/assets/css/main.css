@@ -1,0 +1,14 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@config "../../../tailwind.config.mjs";
+@import "../../design-system/generated/tokens.css";
+@import "tailwindcss";
+
+@layer base {
+    body {
+        background-color: rgb(var(--surface) / 1);
+        color: rgb(var(--surface-fg) / 1);
+        transition:
+            background-color 0.3s ease,
+            color 0.3s ease;
+    }
+}
