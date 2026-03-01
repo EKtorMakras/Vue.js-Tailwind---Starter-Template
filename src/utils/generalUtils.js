@@ -8,6 +8,14 @@ export function isDefined(value) {
 }
 
 /**
+ * Checks if the code is running in a browser environment (client-side).
+ * @returns {boolean} - True if running in browser, false if SSR or Node.js.
+ */
+export function isBrowser() {
+    return typeof window !== "undefined" && typeof document !== "undefined";
+}
+
+/**
  * Checks if a value is a valid number (not null, undefined, or NaN)
  * Useful for filtering data before calculations
  *

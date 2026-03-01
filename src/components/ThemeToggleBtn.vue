@@ -12,7 +12,7 @@ const toggleTheme = () => {
 
 <template>
     <button
-        class="focus-state relative inline-flex h-8 w-18 cursor-pointer items-center rounded-full bg-white shadow-xs transition-colors duration-300 dark:bg-surface-variant"
+        class="focus-state relative inline-flex h-8 w-18 cursor-pointer items-center rounded-full bg-card shadow-xs transition-colors duration-300"
         :aria-label="isDark ? 'Switch to light mode' : 'Switch to dark mode'"
         role="switch"
         :aria-checked="isDark"
@@ -20,7 +20,7 @@ const toggleTheme = () => {
     >
         <!-- Thumb -->
         <span
-            class="flex-center size-6 transform rounded-full bg-surface-variant/80 text-xs text-yellow-500 transition duration-300 dark:bg-surface-variant-dark/90"
+            class="flex-center size-6 transform rounded-full bg-surface-variant text-xs text-yellow-500 transition duration-300"
             :class="[isDark ? 'translate-x-11 shadow-[0_2px_6px_rgba(255,255,255,0.3)]' : 'translate-x-1 shadow-sm']"
         >
             <svg

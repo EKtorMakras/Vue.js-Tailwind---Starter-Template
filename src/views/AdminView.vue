@@ -12,19 +12,31 @@ function handleLogout() {
 </script>
 
 <template>
-    <div class="admin-page">
-        <h1>Admin Dashboard</h1>
-        <p>Welcome, {{ authStore.user?.username }}!</p>
-        <p>Role: {{ authStore.user?.role }}</p>
+    <div class="p-5">
+        <h1 class="mb-5 text-2xl font-bold">
+            Admin Dashboard
+        </h1>
+        <p class="my-2.5">
+            Welcome, {{ authStore.user?.username }}!
+        </p>
+        <p class="my-2.5">
+            Role: {{ authStore.user?.role }}
+        </p>
 
-        <div class="admin-content">
-            <h2>Protected Content</h2>
-            <p>This page is only accessible to authenticated users.</p>
-            <p>It demonstrates the navigation guard in action.</p>
+        <div class="my-7.5 p-5 bg-surface-variant rounded-lg">
+            <h2 class="mb-2.5 text-xl font-semibold text-surface-fg">
+                Protected Content
+            </h2>
+            <p class="text-surface-fg">
+                This page is only accessible to authenticated users.
+            </p>
+            <p class="text-surface-fg">
+                It demonstrates the navigation guard in action.
+            </p>
         </div>
 
         <button
-            class="logout-btn"
+            class="px-5 py-2.5 bg-error-500 text-error-500-fg border-none rounded cursor-pointer hover:bg-error-600 transition-colors"
             @click="handleLogout"
         >
             Logout
@@ -32,40 +44,4 @@ function handleLogout() {
     </div>
 </template>
 
-<style lang="scss" scoped>
-.admin-page {
-    padding: 20px;
-
-    h1 {
-        margin-bottom: 20px;
-    }
-
-    p {
-        margin: 10px 0;
-    }
-}
-
-.admin-content {
-    margin: 30px 0;
-    padding: 20px;
-    background-color: #f5f5f5;
-    border-radius: 8px;
-
-    h2 {
-        margin-bottom: 10px;
-    }
-}
-
-.logout-btn {
-    padding: 10px 20px;
-    background-color: #f44336;
-    color: white;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-
-    &:hover {
-        background-color: #d32f2f;
-    }
-}
-</style>
+<style lang="scss" scoped></style>

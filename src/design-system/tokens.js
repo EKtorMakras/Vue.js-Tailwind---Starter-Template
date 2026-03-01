@@ -26,6 +26,11 @@ export default {
             success: "#15803d",
             error: "#b91c1c",
         },
+        // Flat colors (no shades, used as-is: bg-warning, bg-info, etc.)
+        flat: {
+            warning: "#f59e0b",
+            info: "#0ea5e9",
+        },
         // Semantic theme tokens (context-specific colors)
         themes: {
             light: {
@@ -44,6 +49,9 @@ export default {
                 // Theme-specific palette
                 palette: {
                     primary: "#35a3c2",
+                },
+                flat: {
+                    warning: "#dd8e0a",
                 },
                 // Flat semantic tokens
                 surface: "#0f172a",

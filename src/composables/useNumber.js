@@ -1,4 +1,4 @@
-import { isDefined } from "@/helpers/generalHelpers";
+import { isDefined } from "@/utils/generalUtils";
 
 /**
  * NUMBER HELPERS
